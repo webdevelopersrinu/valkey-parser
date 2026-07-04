@@ -1,0 +1,49 @@
+{
+  "name": "valkey-parser",
+  "version": "1.0.0",
+  "description": "Javascript Valkey protocol (RESP) parser",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha",
+    "benchmark": "node ./benchmark",
+    "lint": "standard --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webdevelopersrinu/valkey-parser.git"
+  },
+  "keywords": [
+    "valkey",
+    "protocol",
+    "parser",
+    "database",
+    "javascript",
+    "node",
+    "nodejs",
+    "resp"
+  ],
+  "files": [
+    "index.js",
+    "lib"
+  ],
+  "engines": {
+    "node": ">=4"
+  },
+  "dependencies": {
+    "valkey-errors": "^1.0.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.1.0",
+    "standard": "^17.0.0"
+  },
+  "author": "Stalwart Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/webdevelopersrinu/valkey-parser/issues"
+  },
+  "homepage": "https://github.com/webdevelopersrinu/valkey-parser#readme",
+  "directories": {
+    "test": "test",
+    "lib": "lib"
+  }
+}
