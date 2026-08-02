@@ -36,12 +36,12 @@
     "mocha": "^10.1.0",
     "standard": "^17.0.0"
   },
-  "author": "Stalwart Team",
+  "author": "Srinu Desetti",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/webdevelopersrinu/valkey-parser/issues"
   },
-  "homepage": "https://github.com/webdevelopersrinu/valkey-parser#readme",
+  "homepage": "https://blog.srinudesetti.in/open-source/valkey-parser",
   "directories": {
     "test": "test",
     "lib": "lib"
